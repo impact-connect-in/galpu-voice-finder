@@ -1,0 +1,28 @@
+name: Something is not working
+description: Tell us what went wrong. Easy English is fine.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you ask or do, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: For example Android phone, Chrome.
+  - type: dropdown
+    id: how
+    attributes:
+      label: How did you ask?
+      options: [Voice, Typed]
+  - type: input
+    id: lang
+    attributes:
+      label: Language you spoke
+  - type: markdown
+    attributes:
+      value: Please do not add personal details, phone numbers or keys.
